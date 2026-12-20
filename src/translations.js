@@ -25,6 +25,7 @@ export const translations = {
     "about.experience.title": "From study to practice",
     "about.experience.description": "At a company, I developed a mobile app, a website, and a platform for medical clinics. In personal projects, I taught myself React, Ubuntu, Tailscale, and more.",
     "about.exploration.title": "Beyond software",
+    "about.exploration.period": "2026 – present",
     "about.exploration.description": "I'm currently working on a project with a company, learning about AI, HPC, Digital Twins, and simulations. I also explore 3D scene composition and scientific visualization.",
     "about.quote": "“Own little, know much, strengthen the body, cultivate the mind, and preserve freedom. Make existence a journey, not an accumulation of possessions.”",
     "skills.title": "Skills",
@@ -40,10 +41,7 @@ export const translations = {
     "projects.taurivan.description": "Multilingual website for TAURIVAN, KosterTI's Omniverse engineering platform for running simulations on the client's own infrastructure, in the cloud, or in a hybrid setup. Static site with nine pages in Portuguese, English, Spanish, and German, a proportional layout for large monitors, a responsive mobile menu, a presentation video, an expandable FAQ, and a contact form. Still being improved.",
     "projects.siteButton": "View site",
     "projects.portfolio.description": "This portfolio itself, built from scratch with React and Vite. It has a Portuguese and English version, an interactive 3D globe modeled in Blender and rendered with model-viewer, scroll-triggered animations that respect reduced-motion settings, a terminal-style typing effect, and a responsive layout with a mobile menu.",
-    "projects.openusd.description": "Industrial 3D scene composition project developed during NVIDIA DLI's OpenUSD fundamentals course. It explores modular asset organization with USD, USDA, and USDC files, using Stages, Prims, Layers, References, Payloads, Variants, materials, and assemblies to build reusable, non-destructive workflows for NVIDIA Omniverse and Digital Twins.",
-    "projects.kitcae.description": "Scientific visualization project focused on automotive aerodynamics with NVIDIA Kit-CAE. CFD datasets were imported into OpenUSD and explored through streamlines, pressure and velocity fields, planar slices, volumes, color mapping, voxelization, and animated flow inside NVIDIA Omniverse.",
-    "projects.button": "View code",
-    "projects.tag.sciviz": "Scientific Visualization"
+    "projects.button": "View code"
   },
   "pt": {
     "nav.home": "Início",
@@ -71,6 +69,7 @@ export const translations = {
     "about.experience.title": "Do estudo à prática",
     "about.experience.description": "Em uma empresa, desenvolvi um aplicativo, um site e uma plataforma para clínicas médicas. Em projetos pessoais, aprendi sozinho React, Ubuntu, Tailscale etc.",
     "about.exploration.title": "Além do software",
+    "about.exploration.period": "2026 – hoje",
     "about.exploration.description": "Atualmente, trabalho em um projeto com uma empresa, aprendendo sobre IA, HPC, Digital Twins e simulações. Também exploro composição de cenas 3D e visualização científica.",
     "about.quote": "“Possuir pouco, saber muito, fortalecer o corpo, cultivar a mente e preservar a liberdade. Fazer da existência uma jornada, não um acúmulo de posses.”",
     "skills.title": "Skills",
@@ -86,9 +85,6 @@ export const translations = {
     "projects.taurivan.description": "Site multilíngue da TAURIVAN, a plataforma de engenharia em Omniverse da KosterTI para rodar simulações na infraestrutura do próprio cliente, na nuvem ou em modo híbrido. Site estático com nove páginas em português, inglês, espanhol e alemão, layout proporcional para monitores grandes, menu mobile responsivo, vídeo de apresentação, FAQ expansível e formulário de contato. Ainda em evolução.",
     "projects.siteButton": "Ver site",
     "projects.portfolio.description": "Este próprio portfólio, desenvolvido do zero com React e Vite. Tem versão em português e inglês, um globo 3D interativo modelado no Blender e renderizado com model-viewer, animações ativadas pela rolagem que respeitam a preferência de movimento reduzido, efeito de digitação estilo terminal e layout responsivo com menu mobile.",
-    "projects.openusd.description": "Projeto de composição de uma cena 3D industrial desenvolvido durante o curso de fundamentos de OpenUSD da NVIDIA DLI. Explora a organização modular de assets com arquivos USD, USDA e USDC, utilizando Stages, Prims, Layers, References, Payloads, Variants, materiais e assemblies para criar fluxos reutilizáveis e não destrutivos no NVIDIA Omniverse e em Digital Twins.",
-    "projects.kitcae.description": "Projeto de visualização científica focado em aerodinâmica automotiva com NVIDIA Kit-CAE. Datasets de CFD foram importados para OpenUSD e explorados por meio de linhas de fluxo, campos de pressão e velocidade, cortes planares, volumes, mapeamento de cores, voxelização e fluxo animado dentro do NVIDIA Omniverse.",
-    "projects.button": "Ver código",
-    "projects.tag.sciviz": "Visualização Científica"
+    "projects.button": "Ver código"
   }
 }

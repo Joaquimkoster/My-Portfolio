@@ -3,7 +3,7 @@ import EarthGlobe from './EarthGlobe.jsx'
 import { translations } from '../translations.js'
 
 const milestones = ['education', 'experience', 'exploration']
-const years = { education: '2025', experience: '2026', exploration: '2027' }
+const years = { education: '2025', experience: '2026', exploration: 'about.exploration.period' }
 
 const copyKeys = ['about.intro', 'about.goal', 'about.outlook']
 
@@ -82,7 +82,7 @@ export default function About({ t, language, motionEnabled }) {
           <ol className="about-timeline" ref={timelineRef}>
             {milestones.map((id) => (
               <li key={id} className={`about-step${id === 'exploration' ? ' about-step-current' : ''}`}>
-                {years[id] && <span className="about-step-year">{years[id]}</span>}
+                {years[id] && <span className="about-step-year">{years[id].startsWith('about.') ? t(years[id]) : years[id]}</span>}
                 <h4 className="about-lang-stack">
                   {Object.keys(translations).map((lang) => (
                     <span key={lang} lang={lang} aria-hidden={lang !== language} data-active={lang === language}>{translations[lang][`about.${id}.title`]}</span>

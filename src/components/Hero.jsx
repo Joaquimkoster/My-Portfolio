@@ -77,7 +77,7 @@ export default function Hero({ t }) {
                 <path fillRule="evenodd" d="M5 4h14a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5H5a5 5 0 0 1-5-5V9a5 5 0 0 1 5-5Zm5 4v8l6-4-6-4Z" />
               </svg>
             </a>
-            <a className="email-social" href="mailto:joaquimkoster@gmail.com" aria-label="E-mail: joaquimkoster@gmail.com">
+            <a className="email-social" href="mailto:joaquim.koster@hotmail.com" aria-label="E-mail: joaquim.koster@hotmail.com">
               <svg className="social-icon email-icon" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M3 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 2v.5l9 6.23 9-6.23V6H3Zm18 12V8.93l-8.43 5.84a1 1 0 0 1-1.14 0L3 8.93V18h18Z" />
               </svg>
