@@ -7,8 +7,8 @@ Personal portfolio of Joaquim Köster, built with React + Vite. It includes proj
 Requires Node.js 20.19+ or 22.12+.
 
 ```sh
-git clone https://github.com/Joaquimkoster/Portfolio.git
-cd Portfolio
+git clone https://github.com/Joaquimkoster/My-Portfolio.git
+cd My-Portfolio
 npm ci
 npm run dev
 ```

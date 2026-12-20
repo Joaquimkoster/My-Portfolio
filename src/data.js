@@ -326,7 +326,7 @@ export const projects = [
     "tagsClass": "project-tags",
     "actions": [
       {
-        "href": "https://github.com/Joaquimkoster/Portfolio",
+        "href": "https://github.com/Joaquimkoster/My-Portfolio",
         "label": "projects.button"
       }
     ]
